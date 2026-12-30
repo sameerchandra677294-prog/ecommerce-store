@@ -15,12 +15,12 @@ export interface Category{
 export interface Product{
     id : string
     name: string
-    category : string
+    category : Category
     price : string
     isFeatured : boolean
     size : Size
     color : Color
-    images : Image[]
+    image : Image[]
 };
 
 export interface Image{
@@ -38,5 +38,5 @@ export interface Color{
     id : string
     name : string
     value : string
-    
+
 }

@@ -4,6 +4,8 @@ import "./globals.css";
 import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
 import { Suspense } from "react";
+import ModalProviders from "@/providers/modal-providers";
+import ToastProvider from "@/providers/toast-provider";
 
 
 const urbanist = Urbanist({
@@ -24,6 +26,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
          <Suspense fallback={<div className="h-16 border-b" />}>
+         <ModalProviders/>
+         <ToastProvider/>
           <Navbar />
         </Suspense>
         {children}
